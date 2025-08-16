@@ -1,0 +1,97 @@
+.box{
+    background-color: rgb(170, 167, 176);
+    width: 300px;
+    height: 200px;
+    text-align: center;
+    line-height: 180px; 
+    /* margin: 300px auto; */
+    color: white;
+}
+.box:hover{
+    background-color: #5c5864;
+}
+.box2{
+    background-color: #5c5864;
+    width: 300px;
+    height: 200px;
+    text-align: center;
+    line-height: 180px; 
+    /* margin: 50px auto; */
+    color: white;
+}
+.box2:hover{
+    background-color: #489ce6;
+   
+}
+.box3{
+    background-color: #5c5864;
+    width: 300px;
+    height: 200px;
+    text-align: center;
+    line-height: 180px; 
+    /* margin: 50px auto; */
+    color: white;
+}
+.box3:hover{
+    transform: scale(1.2);
+}
+.box4{
+    background-color: #5c5864;
+    width: 300px;
+    height: 200px;
+    text-align: center;
+    line-height: 180px; 
+    /* margin: 50px auto; */
+    color: white;
+}
+.box4:hover{
+    transform: scale(0.8);
+    transition: all 0.5s ease;
+}
+.box5{
+    background-color: #5c5864;
+    width: 300px;
+    height: 200px;
+    text-align: center;
+    line-height: 180px; 
+    /* margin: 50px auto; */
+    color: white;
+}
+.box5:hover{
+    transform: rotate(45deg);
+}
+.box6{
+    background-color: #5c5864;
+    width: 300px;
+    height: 200px;
+    text-align: center;
+    line-height: 180px; 
+    /* margin: 50px auto; */
+    color: white;
+}
+.box6:hover{
+
+    border-radius: 50%;
+    transition:  0.5s ease-in-out;
+}
+.container{
+    width: 300px;
+    height: 200px;
+    text-align: center;
+    line-height: 140px;
+    margin-top: 20px;
+    /* padding: 10px; */
+    /* overflow: hidden; */
+}
+.box7{
+    /* width: 300px;
+    height: 200px; */
+    background-color: #5c5864;
+    color: white;
+    /* padding: 50px; */
+    border: 15px inset blue;
+}
+.box7:hover{
+    border: 10px solid #5c5864;
+    /* transition: all 0.5s ease-in-out; */
+}
